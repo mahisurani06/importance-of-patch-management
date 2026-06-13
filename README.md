@@ -1,8 +1,8 @@
-\#  Patch Management in Cybersecurity
+##  Patch Management in Cybersecurity
 
 
 
-\#  Project Overview
+##  Project Overview
 
 
 
@@ -16,7 +16,7 @@ Patch management is one of the most critical cybersecurity practices, helping or
 
 
 
-\#  Objective
+##  Objective
 
 
 
@@ -36,7 +36,7 @@ The main objectives of this project are:
 
 
 
-\# Contents of the Report
+## Contents of the Report
 
 
 
@@ -74,7 +74,7 @@ The main report (`patch\_management\_report.md`) includes:
 
 
 
-\#  Key Highlights
+##  Key Highlights
 
 
 
@@ -90,7 +90,7 @@ The main report (`patch\_management\_report.md`) includes:
 
 &#x20;
 
-\# Learning Outcomes
+## Learning Outcomes
 
 
 
@@ -108,5 +108,11 @@ After completing this project, the following concepts were understood:
 
 \- Role of automation in modern cybersecurity
 
+## Author
 
+Mahi Surani
+
+GitHub: https://github.com/mahisurani06
+
+LinkedIn: https://www.linkedin.com/in/mahi-surani-9bab5333b/
 
